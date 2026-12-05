@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="/svenska/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/svg+xml" href="/svenska/favicon.svg" />
+    <link rel="apple-touch-icon" href="/svenska/apple-touch-icon-180x180.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#2C5D8F" />
+    <meta
+      name="description"
+      content="Learn Swedish from zero: short lessons, audio, and spaced review."
+    />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Svenska" />
+    <title>Svenska — Learn Swedish</title>
+    <script>
+      // Apply the saved theme before first paint to avoid a flash.
+      try {
+        var s = JSON.parse(localStorage.getItem('svenska:state') || 'null')
+        var p =
+          s &&
+          s.profiles &&
+          s.profiles.find(function (x) {
+            return x.id === s.activeProfileId
+          })
+        var t = (p && p.settings && p.settings.theme) || 'auto'
+        if (t === 'dark' || (t === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches))
+          document.documentElement.classList.add('dark')
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="/svenska/assets/index-p7rfS2tv.js"></script>
+    <link rel="modulepreload" crossorigin href="/svenska/assets/schemas-DUcBKlSA.js">
+    <link rel="modulepreload" crossorigin href="/svenska/assets/ui-BWOVHMVo.js">
+    <link rel="modulepreload" crossorigin href="/svenska/assets/hooks-B9x3IQRm.js">
+    <link rel="modulepreload" crossorigin href="/svenska/assets/hooks-GfjQlvVL.js">
+    <link rel="modulepreload" crossorigin href="/svenska/assets/store-B3wQ7D7n.js">
+    <link rel="modulepreload" crossorigin href="/svenska/assets/dates-BbS1XNnm.js">
+    <link rel="modulepreload" crossorigin href="/svenska/assets/srs-DuZV3GKL.js">
+    <link rel="modulepreload" crossorigin href="/svenska/assets/schema-DUgZnaCz.js">
+    <link rel="modulepreload" crossorigin href="/svenska/assets/actions-cHwx8QlA.js">
+    <link rel="stylesheet" crossorigin href="/svenska/assets/index-dCEXtrE7.css">
+  <link rel="manifest" href="/svenska/manifest.webmanifest"></head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
