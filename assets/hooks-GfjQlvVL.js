@@ -1,0 +1,1 @@
+import{b as e,u as t,v as n}from"./ui-BWOVHMVo.js";var r=e(n(),1);function i(e){return(0,r.useSyncExternalStore)(t.subscribe,()=>e(t.get()))}function a(){return i(e=>e.profiles)}function o(){return i(e=>e.profiles.find(t=>t.id===e.activeProfileId)??null)}function s(){let e=o();if(!e)throw Error(`useProfile() used without an active profile`);return e}export{s as n,a as r,o as t};

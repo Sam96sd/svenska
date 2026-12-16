@@ -1,0 +1,1 @@
+function e(e){return e===1?{sv:`Perfekt!`,en:`Perfect — no mistakes!`}:e>=.8?{sv:`Bra jobbat!`,en:`Great job!`}:e>=.5?{sv:`Snyggt!`,en:`Nicely done!`}:{sv:`Bra kämpat!`,en:`Good effort — practice makes perfect!`}}export{e as t};

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>iSam has moved</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #f6f7fb;
+        --card: #fff;
+        --ink: #17202e;
+        --muted: #5b6577;
+        --line: #dde2ec;
+        --primary: #2b5c8f;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0f141c;
+          --card: #171e29;
+          --ink: #e8edf5;
+          --muted: #9aa5b8;
+          --line: #2a3443;
+          --primary: #7fb0e6;
+        }
+      }
+      body {
+        margin: 0;
+        min-height: 100dvh;
+        display: grid;
+        place-items: center;
+        background: var(--bg);
+        color: var(--ink);
+        font:
+          16px/1.55 system-ui,
+          sans-serif;
+      }
+      main {
+        max-width: 30rem;
+        margin: 2rem 1rem;
+        padding: 1.75rem;
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 1.25rem;
+      }
+      h1 {
+        margin: 0 0 0.5rem;
+        font-size: 1.6rem;
+      }
+      p,
+      li {
+        color: var(--muted);
+      }
+      a.button {
+        display: block;
+        margin: 1.25rem 0;
+        padding: 0.8rem 1rem;
+        border-radius: 0.8rem;
+        background: var(--primary);
+        color: #fff;
+        text-align: center;
+        font-weight: 600;
+        text-decoration: none;
+      }
+      a {
+        color: var(--primary);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p style="margin: 0; color: var(--primary); font-weight: 600">iSam · IELTS preparation</p>
+      <h1>iSam has moved</h1>
+      <p>
+        iSam now has its own address and needs a personal access code. Ask the person who shared
+        iSam with you for a code.
+      </p>
+      <a class="button" href="https://isam.samprep.workers.dev/">Open the new iSam</a>
+      <p><strong>Bring your progress with you</strong> (on this same device and browser):</p>
+      <ol>
+        <li>
+          Open <a href="../#/settings">Svenska settings</a> and choose
+          <strong>Export progress</strong>.
+        </li>
+        <li>
+          In the new iSam, open Settings and choose <strong>Import progress</strong> with that file.
+        </li>
+      </ol>
+    </main>
+    <script>
+      // Remove the old iSam's offline copy from this device.
+      if ('serviceWorker' in navigator)
+        navigator.serviceWorker
+          .getRegistrations()
+          .then((regs) =>
+            regs.filter((r) => r.scope.endsWith('/isam/')).forEach((r) => r.unregister()),
+          )
+    </script>
+  </body>
+</html>
